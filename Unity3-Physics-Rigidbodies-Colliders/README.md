@@ -36,5 +36,10 @@ Create a ball run!
 Download the assets below and use this and other assets from the Asset store.  
 
 Download a selection of tubes and curves for your ball run.    
-[tubes.zip](./assets/tubes.zip)
+[tubes.zip](./assets/tubes.zip). 
+
+Tip: You will need to add *mesh colliders* to the tube models once they are in your scene (otherwise the ball will fall through them).   
+
+Have a look at mine:
+[<img src="img/ballrun.jpg">](https://youtu.be/CcNMubI3M0o?si=PL-bOei2UsmsM8AA)
 
