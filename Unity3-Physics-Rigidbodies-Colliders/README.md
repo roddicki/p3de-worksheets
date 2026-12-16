@@ -19,6 +19,10 @@ These videos step through the basic ways you can set up and use the physics envi
 ## 3 Rigidbodies and physics properties
 [<img src="img/unity-physics-3.jpg">](https://uwe.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0b580ced-c9a1-4a00-a559-b4c0014917d6)
 
+Scroll down the following page to find the physics materials settings for a range of materials like Metal, Mud, Wood etc.
+https://medium.com/sun-dog-studios/rapid-unity-tutorials-1-physics-materials-68758351fd8a
+Using these setting will make your object behave like those materials
+
 ## 4 Capturing collisions with a script
 [<img src="img/unity-physics-4.jpg">](https://uwe.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e1ffacd9-23a7-45ef-8fdd-b4c00151760a)
 
